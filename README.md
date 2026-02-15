@@ -1,4 +1,4 @@
-Im currently working on # 💫 About Me:
+About Me:
 I’m a innovative c++ Programmer <br>I’m currently working on various real life projects<br>I’m currently learning Data structure and Algorithms<br>Pursuing Btech CSE from Chandigarh Engineering College
 
 
